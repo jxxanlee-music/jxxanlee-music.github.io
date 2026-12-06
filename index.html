@@ -1232,8 +1232,16 @@
 
     /* Experience timeline */
 
-    .experience-group + .experience-group {
-      margin-top: clamp(38px, 6vw, 68px);
+    .experience-groups {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(28px, 4.5vw, 60px);
+    }
+
+    @media (max-width: 760px) {
+      .experience-groups {
+        grid-template-columns: minmax(0, 1fr);
+      }
     }
 
     .experience-group-title {
@@ -1244,14 +1252,13 @@
       line-height: 1.3;
     }
 
-    @media (min-width: 761px) {
-      .timeline-row--undated .timeline-title {
-        grid-column: 1 / 3;
-      }
+    .experience-group .timeline-row {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 14px;
+    }
 
-      .timeline-row--undated .timeline-description {
-        grid-column: 3;
-      }
+    .experience-group .timeline-description {
+      grid-column: 1;
     }
 
     .timeline {
@@ -2674,43 +2681,45 @@ And creative work focuses primarily on music for visual media and video games, w
     </div>
 
 
-    <section class="experience-group" aria-labelledby="commercial-projects-title">
-      <h3 class="experience-group-title" id="commercial-projects-title" lang="en">Commercial Projects</h3>
-      <div class="timeline">
-        <article class="timeline-row timeline-row--undated">
-          <div class="timeline-title">
-            <h4>Game Music Concerts</h4>
-            <p class="timeline-role">Score Preparation</p>
-          </div>
+    <div class="experience-groups">
+      <section class="experience-group" aria-labelledby="commercial-projects-title">
+        <h3 class="experience-group-title" id="commercial-projects-title" lang="en">Commercial Projects</h3>
+        <div class="timeline">
+          <article class="timeline-row">
+            <div class="timeline-title">
+              <h4>Game Music Concerts</h4>
+              <p class="timeline-role">Score Preparation</p>
+            </div>
 
-          <p class="timeline-description">
-            「BIOHAZARD 30th Anniversary Concerts」「DREAMDAZE Ⅳ」などの
-            ゲームオーケストラコンサートで、楽譜制作を補助。
-          </p>
-        </article>
-      </div>
-    </section>
+            <p class="timeline-description">
+              「BIOHAZARD 30th Anniversary Concerts」「DREAMDAZE Ⅳ」などの
+              ゲームオーケストラコンサートで、楽譜制作を補助。
+            </p>
+          </article>
+        </div>
+      </section>
 
-    <section class="experience-group" aria-labelledby="personal-projects-title">
-      <h3 class="experience-group-title" id="personal-projects-title" lang="en">Personal &amp; Student Projects</h3>
-      <div class="timeline">
-        <article class="timeline-row timeline-row--undated">
-          <div class="timeline-title">
-            <h4>Composition &amp; Audio Production</h4>
-          </div>
+      <section class="experience-group" aria-labelledby="personal-projects-title">
+        <h3 class="experience-group-title" id="personal-projects-title" lang="en">Personal &amp; Student Projects</h3>
+        <div class="timeline">
+          <article class="timeline-row">
+            <div class="timeline-title">
+              <h4>Composition &amp; Audio Production</h4>
+            </div>
 
-          <p class="timeline-description">
-            国立音楽大学では、二重奏、室内楽、管弦楽、吹奏楽、合唱などの作品や
-            ファンファーレを作曲し、学内外の発表・演奏会に参加しています。
-            2026年には、Unreal Engine 5とWwiseを用いてホラーゲームを個人制作し、
-            ゲームプレイ設計、Blueprint実装、作曲、効果音制作、
-            インタラクティブオーディオ実装を担当しました。
-            また、複数の映像のサウンドリデザインでは、効果音制作、フォーリー、
-            編集、ミキシングを通じて、画面上の動きや素材感、プレイヤーの手応えを音で表現しました。
-          </p>
-        </article>
-      </div>
-    </section>
+            <p class="timeline-description">
+              国立音楽大学では、二重奏、室内楽、管弦楽、吹奏楽、合唱などの作品や
+              ファンファーレを作曲し、学内外の発表・演奏会に参加しています。
+              2026年には、Unreal Engine 5とWwiseを用いてホラーゲームを個人制作し、
+              ゲームプレイ設計、Blueprint実装、作曲、効果音制作、
+              インタラクティブオーディオ実装を担当しました。
+              また、複数の映像のサウンドリデザインでは、効果音制作、フォーリー、
+              編集、ミキシングを通じて、画面上の動きや素材感、プレイヤーの手応えを音で表現しました。
+            </p>
+          </article>
+        </div>
+      </section>
+    </div>
 
   </div>
 </section>
